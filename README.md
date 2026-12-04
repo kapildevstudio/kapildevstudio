@@ -1,29 +1,20 @@
 # Kapil Dev Studio
 
-Kapil Dev Studio is an independent mobile game development studio focused on creating fun, engaging, and easy-to-play games for players of all ages.
+Kapil Dev Studio is an independent mobile game studio that creates bold, playful and slightly crazy games for Android players.
 
-Our goal is to deliver enjoyable gaming experiences with simple gameplay, creative ideas, and smooth performance across Android devices.
+## Games
 
-## 🎮 What We Do
-- Casual mobile games
-- Simple and engaging gameplay
-- Lightweight and smooth performance
-- Games designed for players of all ages
+- **SNAKE - Egg Hunter**: the classic snake game reborn in glowing neon. Hunt eggs, grow fast and beat your high score offline. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.kapil.snakeegg)
 
-## 🚀 Our Mission
-To create fun and accessible mobile games that anyone can enjoy anytime, anywhere.
+## Watch and Follow
 
-## 📱 Platforms
-- Android (Google Play)
+- Gameplay trailer: https://www.youtube.com/watch?v=lLHgWQzo1nY
+- YouTube channel: https://www.youtube.com/channel/UCT54etNlAY7TyvS7JIny-Xg
+- All games on Google Play: https://play.google.com/store/apps/dev?id=4738669634724986386
+- Website: https://kapildevstudio.github.io/
 
-## 🛠 Technologies
-- Unity / Game Engines
-- Android Development
-- Mobile Game Design
+## Support
 
-## 📬 Contact
-For support or inquiries, please contact us through the app store page or repository issues.
+For game support, feedback or business enquiries, please email studio.kapildev@gmail.com or visit the [contact page](https://kapildevstudio.github.io/contact.html).
 
----
-
-© Kapil Dev Studio
+&copy; Kapil Dev Studio
